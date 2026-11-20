@@ -62,12 +62,13 @@ export const PROJECTS = [
     ],
   },
   {
-    name: "Froggy",
-    date: "2026",
-    stack: ["Swift", "macOS"],
-    link: "https://github.com/Akshaj01/Froggy",
-    linkLabel: "Akshaj01/Froggy",
-    points: ["A tiny Mac menu-bar frog that turns a file into a PDF, takes a screenshot, and lets you pick the save folder."],
+    name: "Gymbo",
+    date: "Nov 2026 – Present",
+    stack: ["Swift", "SwiftUI", "iOS"],
+    points: [
+      "Native iPhone gym tracker built around a split wheel: each bubble is a day of a workout split (Push, Pull, Legs or a custom one), and the wheel turns to the next day after every workout.",
+      "Logs machines by brand, each with its own history, prefills every set from last time so one tap logs it, and tracks weekly sets per muscle group against a 10–20 set target. Everything is stored on the phone, so it works offline with no login.",
+    ],
   },
   {
     name: "Autonomous Delivery System",
