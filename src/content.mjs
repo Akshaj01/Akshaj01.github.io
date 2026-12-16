@@ -64,10 +64,13 @@ export const PROJECTS = [
   {
     name: "Gymbo",
     date: "Nov 2026 – Present",
-    stack: ["Swift", "SwiftUI", "iOS"],
+    stack: ["Swift", "SwiftUI", "HealthKit", "iOS"],
+    link: "https://apps.apple.com/us/app/gymbo-spin-lift-repeat/id6838581500",
+    linkLabel: "Gymbo on the App Store",
     points: [
-      "Native iPhone gym tracker built around a split wheel: each bubble is a day of a workout split (Push, Pull, Legs or a custom one), and the wheel turns to the next day after every workout.",
+      "Native iPhone gym tracker, live on the App Store, built around a split wheel: each bubble is a day of a workout split (Push, Pull, Legs or a custom one), and the wheel turns to the next day after every workout.",
       "Logs machines by brand, each with its own history, prefills every set from last time so one tap logs it, and tracks weekly sets per muscle group against a 10–20 set target. Everything is stored on the phone, so it works offline with no login.",
+      "Took it from prototype to App Store release on my own: a privacy manifest, read-only HealthKit bodyweight, anonymous opt-out usage stats, and a pass through App Review, then regular updates driven by friends using it at the gym.",
     ],
   },
   {
